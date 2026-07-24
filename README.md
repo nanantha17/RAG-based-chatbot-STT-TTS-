@@ -38,6 +38,7 @@ Deepgram TTS → response.mp3
     ↓
 User hears answer
 ```
+<img width="1212" height="646" alt="RAG_STT_TTS_Evals" src="https://github.com/user-attachments/assets/ebd2bd4d-d5bf-4910-b1db-2b1c8b20359c" />
 
 ---
 
